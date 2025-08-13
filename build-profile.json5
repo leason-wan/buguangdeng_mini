@@ -1,0 +1,55 @@
+{
+  "app": {
+    "signingConfigs": [
+      {
+        "name": "default",
+        "type": "HarmonyOS",
+        "material": {
+          "storePassword": "0000001B3E88E5769FDE401062DCFF98C810DFF60C4DAED506585CAE4C04C598F7028694263893A4FEAB67",
+          "certpath": "E:/workspace/hm/key/17.cer",
+          "keyAlias": "17",
+          "keyPassword": "0000001BDF10A15450AFEA4024A785BA60823A2DC92A37299A555579F73DFD170B349D3E42D69DE3F9EA85",
+          "profile": "E:/workspace/hm/key/多彩补光灯_miniRelease.p7b",
+          "signAlg": "SHA256withECDSA",
+          "storeFile": "E:/workspace/hm/key/17.p12"
+        }
+      }
+    ],
+    "products": [
+      {
+        "name": "default",
+        "signingConfig": "default",
+        "compatibleSdkVersion": "5.0.1(13)",
+        "runtimeOS": "HarmonyOS",
+        "buildOption": {
+          "strictMode": {
+            "caseSensitiveCheck": true,
+            "useNormalizedOHMUrl": true
+          }
+        }
+      }
+    ],
+    "buildModeSet": [
+      {
+        "name": "debug",
+      },
+      {
+        "name": "release"
+      }
+    ]
+  },
+  "modules": [
+    {
+      "name": "entry",
+      "srcPath": "./entry",
+      "targets": [
+        {
+          "name": "default",
+          "applyToProducts": [
+            "default"
+          ]
+        }
+      ]
+    }
+  ]
+}

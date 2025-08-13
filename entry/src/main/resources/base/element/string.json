@@ -1,0 +1,16 @@
+{
+  "string": [
+    {
+      "name": "module_desc",
+      "value": "主页面"
+    },
+    {
+      "name": "EntryAbility_desc",
+      "value": "简单专业的补光灯"
+    },
+    {
+      "name": "EntryAbility_label",
+      "value": "多彩补光灯"
+    }
+  ]
+}
